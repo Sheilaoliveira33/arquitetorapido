@@ -1,0 +1,14 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /api/
+Disallow: /private/
+Disallow: /checkout/
+Disallow: /pagamento-sucesso/
+
+# Permitir acesso apenas às páginas principais
+Allow: /
+Allow: /sobre
+Allow: /projeto/
+
+# Sitemap (opcional)
+# Sitemap: https://seudominio.com/sitemap.xml 
